@@ -15,6 +15,7 @@
 * Wireframe and CSS - Michelle and Harsha
 * Get familiar with socket.io - Michelle and Harsha
 * Start creating user profile pages - Michelle and Harsha
+* Set up AWS web-hosting for videos and profile pictures - all
 
 ### Day 2 - Tuesday, Feb. 8
 * Reviews backend - Jing Jing
@@ -29,7 +30,6 @@
 
 ### Day 4 - Thursday, Feb. 10
 * Finish implementing socket.io - all
-* Set up AWS web-hosting for videos and profile pictures - all
 * Debugging - all
 * Styling - all
 

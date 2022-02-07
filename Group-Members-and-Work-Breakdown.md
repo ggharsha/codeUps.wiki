@@ -17,15 +17,15 @@ Harsha Bandi: Team lead and flex
 * Start creating user profile pages - Michelle and Harsha
 
 ### Day 2 - Tuesday, Feb. 8
-* Create search and filter functionality - Michelle and Jing Jing
-* Inbox functionality - Harsha and Perry
-* Finish styling profiles and created elements - all
-
-### Day 3 - Wednesday, Feb. 9
 * Reviews backend - Jing Jing
 * Reviews frontend - Perry
 * Reviews styling - Michelle
 * Start implementing socket.io - Harsha
+
+### Day 3 - Wednesday, Feb. 9
+* Create search and filter functionality - Michelle and Jing Jing
+* Inbox functionality - Harsha and Perry
+* Finish styling profiles and created elements - all
 
 ### Day 4 - Thursday, Feb. 10
 * Finish implementing socket.io - all

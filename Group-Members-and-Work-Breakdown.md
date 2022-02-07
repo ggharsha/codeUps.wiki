@@ -1,9 +1,9 @@
 # Group members
 
-Michelle Huang: Design lead and flex
-Perry Xie: Frontend lead
-Jing Jing Zhang: Backend lead
-Harsha Bandi: Team lead and flex
+* Michelle Huang: Design lead and flex
+* Perry Xie: Frontend lead
+* Jing Jing Zhang: Backend lead
+* Harsha Bandi: Team lead and flex
 
 # Work breakdown
 
